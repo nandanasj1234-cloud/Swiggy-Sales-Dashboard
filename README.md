@@ -45,7 +45,8 @@ Excel
 
 ## Dashboard Preview
 
-![Uploading Swiggy Sales Dashboard preview.png…]()
+<img width="1817" height="866" alt="Swiggy Sales Dashboard preview" src="https://github.com/user-attachments/assets/5497d5ef-4565-4a3b-bb13-8534bfdd2f2f" />
+
 
 
 
