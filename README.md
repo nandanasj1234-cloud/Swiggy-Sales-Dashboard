@@ -41,6 +41,12 @@ Excel
 * Net Sales by Swiggy One Membership
 * Orders by hour of day
 * Restaurant-wise Net Sales
+* Orders by Rating
+
+## Dashboard Preview
+
+![Uploading Swiggy Sales Dashboard preview.png…]()
+
 
 
 
