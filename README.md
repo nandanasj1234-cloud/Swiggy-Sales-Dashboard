@@ -14,7 +14,7 @@ Excel
 
 ## Project Steps
 1. Imported the dataset
-2. Cleaned and prepared the data
+2. Cleaned and prepared the data using Excel Powerquery
 3. Created Pivot tables
 4. Calculated the main KPIs
 5. Built an Interactive dashboard
